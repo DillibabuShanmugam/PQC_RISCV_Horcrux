@@ -1,0 +1,27 @@
+\contentsline {section}{\numberline {1}Introduction}{2}{section.1}%
+\contentsline {section}{\numberline {2}Signal Description}{2}{section.2}%
+\contentsline {section}{\numberline {3}Protocol Handshake}{2}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Issue Handshake}{2}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Result Handshake}{3}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Complete Protocol Flow}{3}{subsection.3.3}%
+\contentsline {section}{\numberline {4}FSM State Machine}{4}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Hamming-Distance Encoding}{4}{subsection.4.1}%
+\contentsline {section}{\numberline {5}Timing Waveforms}{5}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Barrett\_K(5000) --- Successful 3-Cycle Operation}{5}{subsection.5.1}%
+\contentsline {paragraph}{Cycle-by-cycle explanation:}{5}{section*.7}%
+\contentsline {subsection}{\numberline {5.2}Rejected Instruction (Invalid Opcode)}{5}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Back-to-Back Operations}{5}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Keccak Accumulator Pattern: SET\_C + BCOP32\_AB}{6}{subsection.5.4}%
+\contentsline {paragraph}{Key timing detail:}{6}{section*.11}%
+\contentsline {section}{\numberline {6}Instruction Encoding}{6}{section.6}%
+\contentsline {section}{\numberline {7}Data Flow Through ISE Modules}{7}{section.7}%
+\contentsline {section}{\numberline {8}RTL Correctness Verification}{7}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Simulation Results}{7}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Protocol Correctness Checklist}{7}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}CVXIF Spec Conformance}{8}{subsection.8.3}%
+\contentsline {section}{\numberline {9}GTKWave VCD Waveform Verification}{8}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Barrett\_K(5000) --- Detailed CVXIF Transaction}{8}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Full Test Suite Overview}{9}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Keccak Accumulator Pattern (SET\_C + BCOP32\_AB + XOR3)}{10}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Actual vs Theoretical Comparison}{10}{subsection.9.4}%
+\contentsline {section}{\numberline {10}Conclusion}{11}{section.10}%

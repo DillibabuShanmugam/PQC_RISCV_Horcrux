@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Mar 19 02:44:56 2026
+# Process ID: 144990
+# Current directory: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/scripts
+# Command line: vivado -mode batch -source synth_h_v1.tcl -log ../build/vivado_h_v1.log -journal ../build/vivado_h_v1.jou
+# Log file: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/scripts/../build/vivado_h_v1.log
+# Journal file: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/scripts/../build/vivado_h_v1.jou
+#-----------------------------------------------------------
+source synth_h_v1.tcl

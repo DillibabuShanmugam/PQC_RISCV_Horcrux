@@ -1,0 +1,108 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Mar 19 06:06:59 2026
+# Process ID: 199788
+# Current directory: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/fpga/cw305/scripts
+# Command line: vivado -mode batch -source build_cw305.tcl -log /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/vivado_synth.log -journal /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/vivado_synth.jou
+# Log file: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/vivado_synth.log
+# Journal file: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/vivado_synth.jou
+#-----------------------------------------------------------
+source build_cw305.tcl
+# set script_dir [file dirname [file normalize [info script]]]
+# set project_root [file normalize "${script_dir}/.."]
+# set repo_root [file normalize "${script_dir}/../../.."]
+# set fpga_part "xc7a35tftg256-2"
+# set num_threads 4
+# set num_jobs 4
+# set_param general.maxThreads $num_threads
+# set build_dir "${project_root}/build"
+# file mkdir $build_dir
+# catch {file delete -force {*}[glob -nocomplain ${build_dir}/*]}
+# create_project h_v1_cw305 $build_dir -force -part $fpga_part
+# import_files -fileset constrs_1 -norecurse ${project_root}/src/cw305.xdc
+# add_files -norecurse ${repo_root}/rtl/h_v1_pkg.sv
+# foreach f [glob -nocomplain ${repo_root}/rtl/ise/*.sv] {
+#     add_files -norecurse $f
+# }
+# add_files -norecurse ${repo_root}/rtl/h_v1_top.sv
+# add_files -norecurse ${project_root}/src/h_v1_cw305_top.sv
+# add_files -norecurse ${project_root}/src/cw305_usb_reg_fe.sv
+# set_property top h_v1_cw305_top [current_fileset]
+# update_compile_order -fileset sources_1
+# set_property strategy Flow_PerfOptimized_high [get_runs synth_1]
+# launch_runs -jobs $num_jobs synth_1
+[Thu Mar 19 06:07:06 2026] Launched synth_1...
+Run output will be captured here: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/fpga/cw305/build/h_v1_cw305.runs/synth_1/runme.log
+# wait_on_run synth_1
+[Thu Mar 19 06:07:06 2026] Waiting for synth_1 to finish...
+
+*** Running vivado
+    with args -log h_v1_cw305_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source h_v1_cw305_top.tcl
+
+
+****** Vivado v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source h_v1_cw305_top.tcl -notrace
+Command: synth_design -top h_v1_cw305_top -part xc7a35tftg256-2 -directive PerformanceOptimized -fsm_extraction one_hot -keep_equivalent_registers -resource_sharing off -no_lc -shreg_min_size 5
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tftg256-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 199984
+ERROR: [Synth 8-1766] cannot open include file rtl/h_v1_pkg.sv [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:6]
+ERROR: [Synth 8-2841] use of undefined macro OP_INVALID [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:52]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:52]
+ERROR: [Synth 8-2841] use of undefined macro GRP_KECCAK [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:55]
+ERROR: [Synth 8-2715] syntax error near : [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:55]
+ERROR: [Synth 8-2841] use of undefined macro OP_SET_C [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:57]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:57]
+ERROR: [Synth 8-2841] use of undefined macro OP_BCOP32_AB [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:58]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:58]
+ERROR: [Synth 8-2841] use of undefined macro OP_SET_HI [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:59]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:59]
+ERROR: [Synth 8-2841] use of undefined macro OP_ROL32_L [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:60]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:60]
+ERROR: [Synth 8-2841] use of undefined macro OP_ROL32_H [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:61]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:61]
+ERROR: [Synth 8-2841] use of undefined macro OP_XOR3 [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:62]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:62]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:63]
+ERROR: [Synth 8-2841] use of undefined macro GRP_MOD_ARITH [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:66]
+ERROR: [Synth 8-2841] use of undefined macro OP_BARRETT_K [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:68]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:68]
+ERROR: [Synth 8-2841] use of undefined macro OP_BARRETT_D [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:69]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:69]
+ERROR: [Synth 8-2841] use of undefined macro OP_MONT_K [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:70]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:70]
+ERROR: [Synth 8-2841] use of undefined macro OP_MONT_D [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:71]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:71]
+ERROR: [Synth 8-2841] use of undefined macro OP_CADDQ [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:72]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:72]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:73]
+ERROR: [Synth 8-2841] use of undefined macro GRP_KARATSUBA [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:76]
+ERROR: [Synth 8-2841] use of undefined macro OP_KARATS_1 [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:78]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:78]
+ERROR: [Synth 8-2841] use of undefined macro OP_KARATS_2 [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:79]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:79]
+ERROR: [Synth 8-2841] use of undefined macro OP_KARATS_3 [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:80]
+ERROR: [Synth 8-2715] syntax error near ; [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:80]
+ERROR: [Synth 8-2841] use of undefined macro OP_KARATS_4 [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:81]
+Failed to read verilog '/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv'
+INFO: [Common 17-83] Releasing license: Synthesis
+6 Infos, 0 Warnings, 0 Critical Warnings and 39 Errors encountered.
+synth_design failed
+ERROR: [Common 17-69] Command failed: Synthesis failed - please see the console or run log file for details
+INFO: [Common 17-206] Exiting Vivado at Thu Mar 19 06:07:18 2026...
+[Thu Mar 19 06:07:22 2026] synth_1 finished
+WARNING: [Vivado 12-8222] Failed run(s) : 'synth_1'
+wait_on_run: Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 2303.875 ; gain = 0.000 ; free physical = 1704 ; free virtual = 5908
+# open_run synth_1
+ERROR: [Common 17-69] Command failed: Run 'synth_1' failed. Unable to open
+INFO: [Common 17-206] Exiting Vivado at Thu Mar 19 06:07:22 2026...

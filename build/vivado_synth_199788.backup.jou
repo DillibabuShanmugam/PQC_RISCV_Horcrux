@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Mar 19 06:06:59 2026
+# Process ID: 199788
+# Current directory: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/fpga/cw305/scripts
+# Command line: vivado -mode batch -source build_cw305.tcl -log /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/vivado_synth.log -journal /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/vivado_synth.jou
+# Log file: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/vivado_synth.log
+# Journal file: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/vivado_synth.jou
+#-----------------------------------------------------------
+source build_cw305.tcl

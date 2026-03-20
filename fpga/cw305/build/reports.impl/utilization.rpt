@@ -1,0 +1,35 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
+| Date         : Thu Mar 19 06:12:42 2026
+| Host         : dillibabus-laptop running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_utilization -file /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/fpga/cw305/build/reports.impl/utilization.rpt -hierarchical
+| Design       : h_v1_cw305_top
+| Device       : 7a35tftg256-2
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------+----------------------+------------+------------+---------+------+-----+--------+--------+------------+
+|      Instance      |        Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------+----------------------+------------+------------+---------+------+-----+--------+--------+------------+
+| h_v1_cw305_top     |                (top) |       2547 |       2547 |       0 |    0 | 896 |      0 |      0 |         11 |
+|   (h_v1_cw305_top) |                (top) |        866 |        866 |       0 |    0 | 537 |      0 |      0 |          0 |
+|   i_h_v1           | h_v1_coprocessor_top |       1646 |       1646 |       0 |    0 | 329 |      0 |      0 |         11 |
+|     (i_h_v1)       | h_v1_coprocessor_top |        396 |        396 |       0 |    0 | 108 |      0 |      0 |          0 |
+|     u_karats       |           ise_karats |        570 |        570 |       0 |    0 | 157 |      0 |      0 |          0 |
+|     u_keccak       |       ise_keccak_ops |        353 |        353 |       0 |    0 |  64 |      0 |      0 |          0 |
+|     u_mod          |       ise_mod_reduce |        330 |        330 |       0 |    0 |   0 |      0 |      0 |         11 |
+|   i_usb_reg_fe     |     cw305_usb_reg_fe |         37 |         37 |       0 |    0 |  30 |      0 |      0 |          0 |
++--------------------+----------------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

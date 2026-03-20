@@ -1,0 +1,69 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{2}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}Signal Description}{2}{section.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Complete CV-X-IF signal list (H\_v1 coprocessor ports).}}{2}{table.caption.2}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:signals}{{1}{2}{Complete CV-X-IF signal list (H\_v1 coprocessor ports)}{table.caption.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Protocol Handshake}{2}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Issue Handshake}{2}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Result Handshake}{3}{subsection.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Complete Protocol Flow}{3}{subsection.3.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Complete CV-X-IF protocol flow for one ISE instruction.}}{3}{figure.caption.3}\protected@file@percent }
+\newlabel{fig:protocol}{{1}{3}{Complete CV-X-IF protocol flow for one ISE instruction}{figure.caption.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}FSM State Machine}{4}{section.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces FSM state diagram with Hamming-distance encoding.}}{4}{figure.caption.4}\protected@file@percent }
+\newlabel{fig:fsm}{{2}{4}{FSM state diagram with Hamming-distance encoding}{figure.caption.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Hamming-Distance Encoding}{4}{subsection.4.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces State encoding and pairwise Hamming distances.}}{4}{table.caption.5}\protected@file@percent }
+\newlabel{tab:hamming}{{2}{4}{State encoding and pairwise Hamming distances}{table.caption.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Timing Waveforms}{5}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Barrett\_K(5000) --- Successful 3-Cycle Operation}{5}{subsection.5.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Barrett\_K(5000) = 1671: complete 3-cycle timing.}}{5}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:wave_barrett}{{3}{5}{Barrett\_K(5000) = 1671: complete 3-cycle timing}{figure.caption.6}{}}
+\@writefile{toc}{\contentsline {paragraph}{Cycle-by-cycle explanation:}{5}{section*.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Rejected Instruction (Invalid Opcode)}{5}{subsection.5.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Rejected instruction: opcode \texttt  {0x0033} (ADD) is not custom-3. \texttt  {accept=0}, FSM stays IDLE.}}{5}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:wave_reject}{{4}{5}{Rejected instruction: opcode \texttt {0x0033} (ADD) is not custom-3. \texttt {accept=0}, FSM stays IDLE}{figure.caption.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Back-to-Back Operations}{5}{subsection.5.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Back-to-back: each op takes 3 cycles. Throughput = $20/3 \approx 6.67$\,MIPS.}}{5}{figure.caption.9}\protected@file@percent }
+\newlabel{fig:wave_b2b}{{5}{5}{Back-to-back: each op takes 3 cycles. Throughput = $20/3 \approx 6.67$\,MIPS}{figure.caption.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Keccak Accumulator Pattern: SET\_C + BCOP32\_AB}{6}{subsection.5.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Accumulator pattern: SET\_C stores c, then BCOP32\_AB uses it. \texttt  {acc\_c} updates at posedge C3 (inside ISE\_RESULT state), available for BCOP32\_AB issued at C4.}}{6}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:wave_keccak}{{6}{6}{Accumulator pattern: SET\_C stores c, then BCOP32\_AB uses it. \texttt {acc\_c} updates at posedge C3 (inside ISE\_RESULT state), available for BCOP32\_AB issued at C4}{figure.caption.10}{}}
+\@writefile{toc}{\contentsline {paragraph}{Key timing detail:}{6}{section*.11}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}Instruction Encoding}{6}{section.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces 32-bit instruction encoding. The coprocessor decodes only \texttt  {opcode}, \texttt  {funct3} (group), and \texttt  {funct7[3:0]} (operation).}}{6}{figure.caption.12}\protected@file@percent }
+\newlabel{fig:encoding}{{7}{6}{32-bit instruction encoding. The coprocessor decodes only \texttt {opcode}, \texttt {funct3} (group), and \texttt {funct7[3:0]} (operation)}{figure.caption.12}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Instruction group encoding (funct3).}}{6}{table.caption.13}\protected@file@percent }
+\newlabel{tab:groups}{{3}{6}{Instruction group encoding (funct3)}{table.caption.13}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Data Flow Through ISE Modules}{7}{section.7}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Data flow through the coprocessor. Blue = data bus (rs1/rs2), red dashed = op select. Each ISE module output connects to the MUX via a straight horizontal arrow (no crossing).}}{7}{figure.caption.14}\protected@file@percent }
+\newlabel{fig:dataflow}{{8}{7}{Data flow through the coprocessor. Blue = data bus (rs1/rs2), red dashed = op select. Each ISE module output connects to the MUX via a straight horizontal arrow (no crossing)}{figure.caption.14}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8}RTL Correctness Verification}{7}{section.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.1}Simulation Results}{7}{subsection.8.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Verification summary.}}{7}{table.caption.15}\protected@file@percent }
+\newlabel{tab:verify}{{4}{7}{Verification summary}{table.caption.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2}Protocol Correctness Checklist}{7}{subsection.8.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces CVXIF protocol correctness verification.}}{7}{table.caption.16}\protected@file@percent }
+\newlabel{tab:correct}{{5}{7}{CVXIF protocol correctness verification}{table.caption.16}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.3}CVXIF Spec Conformance}{8}{subsection.8.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Conformance with full CV-X-IF specification.}}{8}{table.caption.17}\protected@file@percent }
+\newlabel{tab:conformance}{{6}{8}{Conformance with full CV-X-IF specification}{table.caption.17}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9}GTKWave VCD Waveform Verification}{8}{section.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.1}Barrett\_K(5000) --- Detailed CVXIF Transaction}{8}{subsection.9.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces GTKWave capture: Barrett\_K(5000) and subsequent ISE transactions. All CVXIF handshake signals visible with correct 3-cycle IDLE$\rightarrow $ISE\_RESULT$\rightarrow $RESULT\_READY$\rightarrow $IDLE pattern.}}{9}{figure.caption.18}\protected@file@percent }
+\newlabel{fig:gtk_barrett}{{9}{9}{GTKWave capture: Barrett\_K(5000) and subsequent ISE transactions. All CVXIF handshake signals visible with correct 3-cycle IDLE$\rightarrow $ISE\_RESULT$\rightarrow $RESULT\_READY$\rightarrow $IDLE pattern}{figure.caption.18}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.2}Full Test Suite Overview}{9}{subsection.9.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces GTKWave capture: overview of first tests showing consistent 3-cycle CVXIF protocol. \texttt  {result\_data\_o} shows Barrett\_K result \texttt  {0x687} (1671), then Mont\_K result \texttt  {0x1}.}}{9}{figure.caption.19}\protected@file@percent }
+\newlabel{fig:gtk_all}{{10}{9}{GTKWave capture: overview of first tests showing consistent 3-cycle CVXIF protocol. \texttt {result\_data\_o} shows Barrett\_K result \texttt {0x687} (1671), then Mont\_K result \texttt {0x1}}{figure.caption.19}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.3}Keccak Accumulator Pattern (SET\_C + BCOP32\_AB + XOR3)}{10}{subsection.9.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces GTKWave capture: Keccak accumulator pattern and remaining tests. Shows SET\_C storing \texttt  {0xDEADBEEF}, BCOP32\_AB producing \texttt  {0x4631423D}, XOR3 producing \texttt  {0xED9E8DDC}, and final tests REJ\_UNIFORM and CADDQ.}}{10}{figure.caption.20}\protected@file@percent }
+\newlabel{fig:gtk_keccak}{{11}{10}{GTKWave capture: Keccak accumulator pattern and remaining tests. Shows SET\_C storing \texttt {0xDEADBEEF}, BCOP32\_AB producing \texttt {0x4631423D}, XOR3 producing \texttt {0xED9E8DDC}, and final tests REJ\_UNIFORM and CADDQ}{figure.caption.20}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.4}Actual vs Theoretical Comparison}{10}{subsection.9.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Actual VCD times vs theoretical prediction (clock period = 10\,ns).}}{11}{table.caption.21}\protected@file@percent }
+\newlabel{tab:actual_vs_theory}{{7}{11}{Actual VCD times vs theoretical prediction (clock period = 10\,ns)}{table.caption.21}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10}Conclusion}{11}{section.10}\protected@file@percent }
+\gdef \@abspage@last{12}

@@ -1,0 +1,34 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
+| Date         : Thu Mar 19 02:50:12 2026
+| Host         : dillibabus-laptop running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_utilization -hierarchical -file ../build/reports/h_v1_utilization.rpt
+| Design       : h_v1_coprocessor_top
+| Device       : 7a35tftg256-2
+| Design State : Synthesized
+----------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------+------------------+------------+------------+---------+------+-----+--------+--------+------------+
+|         Instance         |      Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------------+------------------+------------+------------+---------+------+-----+--------+--------+------------+
+| h_v1_coprocessor_top     |            (top) |       3515 |       3515 |       0 |    0 | 326 |      0 |      0 |          0 |
+|   (h_v1_coprocessor_top) |            (top) |        121 |        121 |       0 |    0 | 105 |      0 |      0 |          0 |
+|   u_cbd                  |          ise_cbd |         44 |         44 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   u_compress             |     ise_compress |        829 |        829 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   u_gf                   | ise_gf_carryless |         23 |         23 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   u_karats               |       ise_karats |        598 |        598 |       0 |    0 | 157 |      0 |      0 |          0 |
+|   u_keccak               |   ise_keccak_ops |        309 |        309 |       0 |    0 |  64 |      0 |      0 |          0 |
+|   u_mod                  |   ise_mod_reduce |       1591 |       1591 |       0 |    0 |   0 |      0 |      0 |          0 |
++--------------------------+------------------+------------+------------+---------+------+-----+--------+--------+------------+
+
+

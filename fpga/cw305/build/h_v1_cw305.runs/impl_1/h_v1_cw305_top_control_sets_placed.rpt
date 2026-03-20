@@ -1,0 +1,107 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
+| Date         : Thu Mar 19 06:12:15 2026
+| Host         : dillibabus-laptop running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_control_sets -verbose -file h_v1_cw305_top_control_sets_placed.rpt
+| Design       : h_v1_cw305_top
+| Device       : xc7a35t
+-------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    29 |
+|    Minimum number of control sets                        |    29 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    48 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    29 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |    11 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    13 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             159 |           48 |
+| No           | No                    | Yes                    |             171 |           30 |
+| No           | Yes                   | No                     |              16 |            8 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |             475 |          240 |
+| Yes          | Yes                   | No                     |              75 |           19 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+--------------------------------------+-----------------------------------+------------------+----------------+--------------+
+| Clock Signal |             Enable Signal            |          Set/Reset Signal         | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------+--------------------------------------+-----------------------------------+------------------+----------------+--------------+
+|  soc_clk     | trigger_reg                          | i_h_v1/u_karats/synced_rst_n_reg  |                1 |              1 |         1.00 |
+|  soc_clk     |                                      | i_usb_reg_fe/SR[0]                |                1 |              2 |         2.00 |
+|  usb_clk_buf | i_usb_reg_fe/usb_addr_r_reg[0]_0     | i_usb_reg_fe/SR[0]                |                1 |              4 |         4.00 |
+|  usb_clk_buf | i_usb_reg_fe/usb_addr_r_reg[0]_1     | i_usb_reg_fe/SR[0]                |                3 |              7 |         2.33 |
+|  usb_clk_buf |                                      | i_usb_reg_fe/usb_addr_r_reg[10]_0 |                4 |              8 |         2.00 |
+|  usb_clk_buf |                                      | i_usb_reg_fe/SR[0]                |                4 |              8 |         2.00 |
+|  usb_clk_buf | i_usb_reg_fe/usb_addr_r_reg[8]_0[0]  | i_usb_reg_fe/SR[0]                |                2 |              8 |         4.00 |
+|  usb_clk_buf | i_usb_reg_fe/usb_addr_r_reg[8]_0[1]  | i_usb_reg_fe/SR[0]                |                3 |              8 |         2.67 |
+|  usb_clk_buf | i_usb_reg_fe/usb_addr_r_reg[8]_0[2]  | i_usb_reg_fe/SR[0]                |                2 |              8 |         4.00 |
+|  usb_clk_buf | i_usb_reg_fe/usb_addr_r_reg[8]_0[3]  | i_usb_reg_fe/SR[0]                |                1 |              8 |         8.00 |
+|  usb_clk_buf | i_usb_reg_fe/E[0]                    | i_usb_reg_fe/SR[0]                |                1 |              8 |         8.00 |
+|  soc_clk     | pass_count                           | i_h_v1/u_karats/synced_rst_n_reg  |                3 |              8 |         2.67 |
+|  usb_clk_buf | i_usb_reg_fe/E[1]                    | i_usb_reg_fe/SR[0]                |                1 |              8 |         8.00 |
+|  usb_clk_buf | i_usb_reg_fe/E[2]                    | i_usb_reg_fe/SR[0]                |                2 |              8 |         4.00 |
+|  usb_clk_buf | i_usb_reg_fe/E[3]                    | i_usb_reg_fe/SR[0]                |                3 |              8 |         2.67 |
+|  soc_clk     | i_h_v1/E[0]                          | i_h_v1/u_karats/synced_rst_n_reg  |                2 |             10 |         5.00 |
+|  soc_clk     | test_idx_rep[3]_i_1_n_0              | i_h_v1/u_karats/synced_rst_n_reg  |                6 |             20 |         3.33 |
+|  soc_clk     |                                      |                                   |                6 |             23 |         3.83 |
+|  soc_clk     | i_h_v1/u_karats/pcross_reg           | i_h_v1/u_karats/synced_rst_n_reg  |               20 |             31 |         1.55 |
+|  soc_clk     | i_h_v1/result_reg                    | i_h_v1/u_karats/synced_rst_n_reg  |               28 |             32 |         1.14 |
+|  soc_clk     | i_h_v1/u_keccak/acc_c                | i_h_v1/u_karats/synced_rst_n_reg  |               30 |             32 |         1.07 |
+|  soc_clk     | i_h_v1/FSM_onehot_ts_state_reg[8][0] | i_h_v1/u_karats/synced_rst_n_reg  |                9 |             32 |         3.56 |
+|  soc_clk     | i_h_v1/u_keccak/acc_hi               | i_h_v1/u_karats/synced_rst_n_reg  |               16 |             32 |         2.00 |
+|  soc_clk     | i_h_v1/u_karats/p0_reg[62]_i_1_n_0   | i_h_v1/u_karats/synced_rst_n_reg  |               44 |             63 |         1.43 |
+|  soc_clk     | i_h_v1/u_karats/p1_reg               | i_h_v1/u_karats/synced_rst_n_reg  |               36 |             63 |         1.75 |
+|  soc_clk     | i_h_v1/rs1_reg0                      | i_h_v1/u_karats/synced_rst_n_reg  |               19 |             73 |         3.84 |
+|  soc_clk     | copro_instr[28]_i_1_n_0              | i_h_v1/u_karats/synced_rst_n_reg  |               26 |             78 |         3.00 |
+|  usb_clk_buf |                                      |                                   |               42 |            136 |         3.24 |
+|  soc_clk     |                                      | i_h_v1/u_karats/synced_rst_n_reg  |               29 |            169 |         5.83 |
++--------------+--------------------------------------+-----------------------------------+------------------+----------------+--------------+
+
+

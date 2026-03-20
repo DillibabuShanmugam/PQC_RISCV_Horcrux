@@ -1,0 +1,305 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:47 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Mar 19 02:44:56 2026
+# Process ID: 144990
+# Current directory: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/scripts
+# Command line: vivado -mode batch -source synth_h_v1.tcl -log ../build/vivado_h_v1.log -journal ../build/vivado_h_v1.jou
+# Log file: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/scripts/../build/vivado_h_v1.log
+# Journal file: /media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/scripts/../build/vivado_h_v1.jou
+#-----------------------------------------------------------
+source synth_h_v1.tcl
+# set design h_v1_coprocessor_top
+# set part xc7a35tftg256-2
+# set out_dir ../build/reports
+# file mkdir $out_dir
+# set_property include_dirs [list ..] [current_fileset]
+# read_verilog -sv ../rtl/h_v1_pkg.sv
+# read_verilog -sv [glob ../rtl/ise/*.sv]
+# read_verilog -sv ../rtl/h_v1_top.sv
+# synth_design -top $design -part $part -mode out_of_context -flatten_hierarchy none -max_dsp 0 -include_dirs [list ..]
+Command: synth_design -top h_v1_coprocessor_top -part xc7a35tftg256-2 -mode out_of_context -flatten_hierarchy none -max_dsp 0 -include_dirs ..
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Vivado_Tcl 4-287] User specified maximum number of block DSP allowed in design is 0
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 145241
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:03:19 . Memory (MB): peak = 2228.621 ; gain = 0.000 ; free physical = 558 ; free virtual = 2214
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'h_v1_coprocessor_top' [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:8]
+	Parameter ST_IDLE bound to: 3'b000 
+	Parameter ST_ISE_RESULT bound to: 3'b011 
+	Parameter ST_RESULT_READY bound to: 3'b101 
+INFO: [Synth 8-6157] synthesizing module 'ise_keccak_ops' [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_keccak_ops.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'ise_keccak_ops' (1#1) [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_keccak_ops.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'ise_mod_reduce' [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_mod_reduce.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'ise_mod_reduce' (2#1) [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_mod_reduce.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'ise_karats' [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_karats.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'ise_karats' (3#1) [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_karats.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'ise_gf_carryless' [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_gf_carryless.sv:7]
+INFO: [Synth 8-226] default block is never used [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_gf_carryless.sv:38]
+INFO: [Synth 8-6155] done synthesizing module 'ise_gf_carryless' (4#1) [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_gf_carryless.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'ise_cbd' [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_cbd.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'ise_cbd' (5#1) [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_cbd.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'ise_compress' [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_compress.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'ise_compress' (6#1) [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/ise/ise_compress.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'h_v1_coprocessor_top' (7#1) [/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/rtl/h_v1_top.sv:8]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:03:21 . Memory (MB): peak = 2228.621 ; gain = 0.000 ; free physical = 1068 ; free virtual = 2808
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:03:22 . Memory (MB): peak = 2228.621 ; gain = 0.000 ; free physical = 1000 ; free virtual = 2754
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tftg256-2
+INFO: [Device 21-403] Loading part xc7a35tftg256-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:03:22 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 993 ; free virtual = 2750
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_q_reg' in module 'h_v1_coprocessor_top'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 ST_IDLE |                              001 |                              000
+           ST_ISE_RESULT |                              010 |                              011
+         ST_RESULT_READY |                              100 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_q_reg' using encoding 'one-hot' in module 'h_v1_coprocessor_top'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:03:23 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 843 ; free virtual = 2647
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   64 Bit       Adders := 1     
+	   3 Input   32 Bit       Adders := 5     
+	   2 Input   32 Bit       Adders := 6     
+	   3 Input    3 Bit       Adders := 12    
+	   3 Input    2 Bit       Adders := 8     
+	   2 Input    2 Bit       Adders := 16    
++---XORs : 
+	   2 Input     63 Bit         XORs := 31    
+	   3 Input     63 Bit         XORs := 1     
+	   2 Input     32 Bit         XORs := 1     
+	   3 Input     32 Bit         XORs := 2     
+	   2 Input      8 Bit         XORs := 1     
++---Registers : 
+	               63 Bit    Registers := 3     
+	               32 Bit    Registers := 5     
+	                6 Bit    Registers := 1     
++---Multipliers : 
+	              23x32  Multipliers := 1     
+	              19x32  Multipliers := 1     
+	              17x32  Multipliers := 4     
+	              13x32  Multipliers := 1     
+	              32x32  Multipliers := 1     
++---Muxes : 
+	   2 Input   63 Bit        Muxes := 31    
+	   2 Input   32 Bit        Muxes := 7     
+	   6 Input   32 Bit        Muxes := 2     
+	   5 Input   32 Bit        Muxes := 1     
+	   7 Input   32 Bit        Muxes := 1     
+	   3 Input   32 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 6     
+	   7 Input    6 Bit        Muxes := 1     
+	   6 Input    6 Bit        Muxes := 2     
+	   4 Input    6 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	   7 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 5     
+	   4 Input    1 Bit        Muxes := 3     
+	   3 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP bk_r0, operation Mode is: A*(B:0xd01).
+DSP Report: operator bk_r0 is absorbed into DSP bk_r0.
+DSP Report: Generating DSP bd_prod, operation Mode is: (A:0x40100)*B.
+DSP Report: operator bd_prod is absorbed into DSP bd_prod.
+DSP Report: operator bd_prod is absorbed into DSP bd_prod.
+DSP Report: Generating DSP bd_prod, operation Mode is: (PCIN>>17)+(A:0x40100)*B.
+DSP Report: operator bd_prod is absorbed into DSP bd_prod.
+DSP Report: operator bd_prod is absorbed into DSP bd_prod.
+DSP Report: Generating DSP bd_r0, operation Mode is: (A:0x7fe001)*B.
+DSP Report: operator bd_r0 is absorbed into DSP bd_r0.
+DSP Report: Generating DSP mk_m_lo, operation Mode is: A*(B:0xf301).
+DSP Report: operator mk_m_lo is absorbed into DSP mk_m_lo.
+DSP Report: Generating DSP mk_mq, operation Mode is: A*(B:0xd01).
+DSP Report: operator mk_mq is absorbed into DSP mk_mq.
+DSP Report: Generating DSP md_m32, operation Mode is: (A:0x1dfff)*B.
+DSP Report: operator md_m32 is absorbed into DSP md_m32.
+DSP Report: operator md_m32 is absorbed into DSP md_m32.
+DSP Report: Generating DSP md_m32, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator md_m32 is absorbed into DSP md_m32.
+DSP Report: operator md_m32 is absorbed into DSP md_m32.
+DSP Report: Generating DSP md_m32, operation Mode is: A*(B:0x1dfff).
+DSP Report: operator md_m32 is absorbed into DSP md_m32.
+DSP Report: operator md_m32 is absorbed into DSP md_m32.
+DSP Report: Generating DSP md_m32, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator md_m32 is absorbed into DSP md_m32.
+DSP Report: operator md_m32 is absorbed into DSP md_m32.
+DSP Report: Generating DSP md_mq64, operation Mode is: (A:0x7fe001)*B.
+DSP Report: operator md_mq64 is absorbed into DSP md_mq64.
+DSP Report: operator md_mq64 is absorbed into DSP md_mq64.
+DSP Report: Generating DSP md_mq64, operation Mode is: (PCIN>>17)+(A:0x7fe001)*B.
+DSP Report: operator md_mq64 is absorbed into DSP md_mq64.
+DSP Report: operator md_mq64 is absorbed into DSP md_mq64.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:03:43 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 577 ; free virtual = 2728
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping	Report (see note below)
++---------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name    | DSP Mapping               | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|ise_mod_reduce | A*(B:0xd01)               | 21     | 12     | -      | -      | 33     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | (A:0x40100)*B             | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | (PCIN>>17)+(A:0x40100)*B  | 20     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | (A:0x7fe001)*B            | 23     | 10     | -      | -      | 33     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | A*(B:0xf301)              | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | A*(B:0xd01)               | 16     | 12     | -      | -      | 28     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | (A:0x1dfff)*B             | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | (PCIN>>17)+A*B            | 16     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | A*(B:0x1dfff)             | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | (PCIN>>17)+A*B            | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | (A:0x7fe001)*B            | 24     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ise_mod_reduce | (PCIN>>17)+(A:0x7fe001)*B | 24     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++---------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:03:43 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 569 ; free virtual = 2727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:03:44 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 561 ; free virtual = 2727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:29 ; elapsed = 00:03:45 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 575 ; free virtual = 2730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:29 ; elapsed = 00:03:45 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 575 ; free virtual = 2730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:29 ; elapsed = 00:03:45 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 575 ; free virtual = 2730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |   722|
+|2     |LUT1   |   275|
+|3     |LUT2   |  1518|
+|4     |LUT3   |   546|
+|5     |LUT4   |   640|
+|6     |LUT5   |   273|
+|7     |LUT6   |   857|
+|8     |MUXF7  |    15|
+|9     |FDCE   |   319|
+|10    |FDPE   |     7|
++------+-------+------+
+
+Report Instance Areas: 
++------+-------------+-----------------+------+
+|      |Instance     |Module           |Cells |
++------+-------------+-----------------+------+
+|1     |top          |                 |  5172|
+|2     |  u_keccak   |ise_keccak_ops   |   390|
+|3     |  u_mod      |ise_mod_reduce   |  2501|
+|4     |  u_karats   |ise_karats       |   858|
+|5     |  u_gf       |ise_gf_carryless |    30|
+|6     |  u_cbd      |ise_cbd          |    60|
+|7     |  u_compress |ise_compress     |  1099|
++------+-------------+-----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:29 ; elapsed = 00:03:45 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 575 ; free virtual = 2731
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:29 ; elapsed = 00:03:46 . Memory (MB): peak = 2240.738 ; gain = 12.117 ; free physical = 576 ; free virtual = 2732
+Synthesis Optimization Complete : Time (s): cpu = 00:00:29 ; elapsed = 00:03:46 . Memory (MB): peak = 2240.746 ; gain = 12.117 ; free physical = 575 ; free virtual = 2732
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2240.746 ; gain = 0.000 ; free physical = 619 ; free virtual = 2817
+INFO: [Netlist 29-17] Analyzing 737 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2326.215 ; gain = 0.000 ; free physical = 559 ; free virtual = 2742
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+30 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:37 ; elapsed = 00:03:48 . Memory (MB): peak = 2326.215 ; gain = 97.688 ; free physical = 695 ; free virtual = 2885
+# create_clock -period 50.0 -name clk_i [get_ports clk_i]
+# report_utilization -hierarchical -file $out_dir/h_v1_utilization.rpt
+# report_timing_summary -file $out_dir/h_v1_timing.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk_i" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+INFO: [Common 17-206] Exiting Vivado at Thu Mar 19 02:50:16 2026...

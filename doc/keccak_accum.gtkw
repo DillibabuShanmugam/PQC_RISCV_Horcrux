@@ -1,0 +1,33 @@
+[*]
+[*] GTKWave Save File — Keccak SET_C + BCOP32_AB Accumulator Pattern
+[*]
+[dumpfile] "/media/dillibabu/PortableSSD/claudecode/PQC/H_v1_CROC_Horcrux/build/sim/h_v1_sim.vcd"
+[timestart] 660000
+[size] 1400 900
+[pos] 0 0
+*-16.000000 700000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_expanded] 1
+[signals_width] 220
+
+@28
+tb_h_v1.clk
+@29
+tb_h_v1.dut.state_q[2:0]
+@28
+tb_h_v1.dut.x_issue_valid_i
+@28
+tb_h_v1.dut.x_issue_resp_accept_o
+@22
+tb_h_v1.dut.op_reg[5:0]
+@22
+tb_h_v1.dut.rs1_reg[31:0]
+@22
+tb_h_v1.dut.rs2_reg[31:0]
+@22
+tb_h_v1.dut.ise_result[31:0]
+@28
+tb_h_v1.dut.x_result_valid_o
+@22
+tb_h_v1.dut.x_result_data_o[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
